@@ -41,7 +41,7 @@ jobs:
         with:
           ref: dev
           submodules: recursive
-          token: ${{ secrets.SUBMODULE_TOKEN }}
+          token: ${{ secrets.SUBMODULE_TOKEN || github.token }}
       - name: Install Node Dependencies
         uses: ./.github/actions/node-build
         with:

@@ -20,7 +20,7 @@ test("settings integration installs only the ADBlock configuration", async () =>
 		for (const pathname of ["/api/ADBlock/", "/api/ADBlock/get", "/settings/", "/settings/ADBlock", "/configs/ADBlock", "/api/Unknown", "/settings/assets/ADBlock.boxjs.json", "/settings/assets/ADBlock.config.js"]) assert.equal(matcher.test(`https://biliverse.github.io${pathname}`), false, name);
 		assert.doesNotMatch(template, /biliverse\.github\.io\/settings\/assets\//);
 		const development = name.includes(".dev.");
-		const source = development ? "https://gist.githubusercontent.com/VirgilClyne/0b0c5ac2b8977d5461d4b3276d120896/raw/" : "https://github.com/Biliverse/ADBlock/releases/download/v{{@package 'version'}}/";
+		const source = development ? "https://gist.githubusercontent.com/VirgilClyne/0b0c5ac2b8977d5461d4b3276d120896/raw/" : "https://github.com/Fdcode6/ADBlock/releases/download/v{{@package 'version'}}/";
 		const file = /^(surge|loon|quantumultx)/.test(name) ? `BiliBili.ADBlock${development ? ".dev" : ""}.boxjs.json` : `config${development ? ".dev" : ""}.bundle.js`;
 		assert.ok(template.includes(source + file), name);
 		if (name.startsWith("quantumultx")) {

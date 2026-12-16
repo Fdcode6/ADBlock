@@ -1,11 +1,12 @@
 {
 	"name": "@biliverse/adblock",
+	"version": "0.7.5",
 	"organizationName": "🪐 Biliverse",
 	"displayName": "📺 BiliBili: 🛡️ ADBlock",
 	"description": "哔哩哔哩：去广告\n自定义去除APP内界面元素",
-	"homepage": "https://biliverse.github.io/guide/ad-block",
+	"homepage": "https://github.com/Fdcode6/ADBlock#readme",
 	"openUrl": "http://boxjs.com/#/app/BiliBili.ADBlock",
-	"icon": "https://github.com/Biliverse/ADBlock/raw/main/src/assets/icon_rounded.png",
+	"icon": "https://github.com/Fdcode6/ADBlock/raw/main/src/assets/icon_rounded.png",
 	"keywords": [],
 	"contributors": [
 		"ClydeTime[https://github.com/ClydeTime]",
@@ -23,7 +24,7 @@
 	"type": "module",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/Biliverse/ADBlock.git"
+		"url": "https://github.com/Fdcode6/ADBlock.git"
 	},
 	"directories": {
 		"example": "example"

@@ -48,7 +48,7 @@ for (const platform of ["surge", "shadowrocket", "loon", "stash", "quantumultx"]
 				case "quantumultx": {
 					const [, match, resource] = line.match(/^(.*?) url echo-response application\/grpc\\r\\ngrpc-status: 0 echo-response (.+)$/);
 					pattern = match;
-					assert.equal(resource, `https://raw.githubusercontent.com/Biliverse/ADBlock/${development ? "dev" : "v{{@package 'version'}}"}/src/assets/empty.grpc`);
+					assert.equal(resource, `https://raw.githubusercontent.com/Fdcode6/ADBlock/${development ? "dev" : "v{{@package 'version'}}"}/src/assets/empty.grpc`);
 					body = await readFile(new URL("../src/assets/empty.grpc", import.meta.url));
 					break;
 				}

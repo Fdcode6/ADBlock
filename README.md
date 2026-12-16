@@ -1,3 +1,6 @@
+> **Fork 说明**：本仓库是 [`Biliverse/ADBlock`](https://github.com/Biliverse/ADBlock) 的独立构建镜像。所有去广告脚本、配置和订阅产物均通过本仓库的 [Releases](https://github.com/Fdcode6/ADBlock/releases) 发布，构建不再依赖 GitHub Packages 私有令牌。
+> 设置面板匹配的 `biliverse.github.io` 仅作为本地代理映射地址保留，用于兼容 Enhanced 提供的通用设置页面；即使上游仓库不可用，已发布的去广告脚本仍可独立工作。
+
 # 🪐 Biliverse: 🛡️ ADBlock
 哔哩哔哩app去广告
 
